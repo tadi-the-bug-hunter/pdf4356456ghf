@@ -1,0 +1,58 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%BoundingBox: 0 0 612 792
+%%Title: GS-FP v4.3 Minimal Baseline
+%%Creator: Local Ghostscript detector research
+%%LanguageLevel: 2
+%%Pages: 1
+%%EndComments
+% Minimal read-only baseline snapshot. No deliberate errors, file/pipe/command
+% operators, font enumeration, or page-device changes.
+% Courier findfont can cause ordinary Ghostscript font-resource lookup/loading;
+% this is therefore not a zero-filesystem-access probe.
+
+/Courier findfont 9 scalefont setfont
+/GFP 60 dict def
+GFP begin
+/YY 756 def
+/ROW { 24 YY moveto show /YY YY 12 sub def } def
+/NEXT { /YY YY 12 sub def 24 YY moveto } def
+/BSTR { /bv exch def bv type /booleantype eq { bv { (true) } { (false) } ifelse } { (nonbool) } ifelse } def
+
+(=== GS-FP v4.3 MINIMAL ===) ROW
+(Version: ) show version show NEXT
+(Revision: ) show
+{ systemdict /revision known { systemdict /revision get 32 string cvs show } { (absent) show } ifelse } stopped { (unavailable) show } if
+NEXT
+(Language level: ) show languagelevel 16 string cvs show NEXT
+(Product: ) show
+{ systemdict /Product known { systemdict /Product get 128 string cvs show } { (absent) show } ifelse } stopped { (unavailable) show } if
+NEXT
+
+(SAFER present/value: ) show
+{ systemdict /SAFER known { systemdict /SAFER get BSTR show } { (absent) show } ifelse } stopped { (unavailable) show } if
+NEXT
+(LockFilePermissions present: ) show systemdict /LockFilePermissions known BSTR show NEXT
+(Userparam LockFilePermissions: ) show
+{ userparams /LockFilePermissions known { userparams /LockFilePermissions get BSTR show } { (absent) show } ifelse } stopped { (unavailable) show } if
+NEXT
+
+(PermitFileReading present: ) show userparams /PermitFileReading known BSTR show NEXT
+(PermitFileWriting present: ) show userparams /PermitFileWriting known BSTR show NEXT
+(PermitFileControl present: ) show userparams /PermitFileControl known BSTR show NEXT
+
+(.forceput present: ) show systemdict /.forceput known BSTR show NEXT
+(.makeoperator present: ) show systemdict /.makeoperator known BSTR show NEXT
+(.activatepathcontrol present: ) show systemdict /.activatepathcontrol known BSTR show NEXT
+(.currentpathcontrolstate present: ) show systemdict /.currentpathcontrolstate known BSTR show NEXT
+
+(System dictionary count: ) show systemdict length 24 string cvs show NEXT
+(Page device dictionary count: ) show currentpagedevice length 24 string cvs show NEXT
+(Font directory count: ) show FontDirectory length 24 string cvs show NEXT
+(PageSize key present: ) show currentpagedevice /PageSize known BSTR show NEXT
+(HWResolution key present: ) show currentpagedevice /HWResolution known BSTR show NEXT
+(OutputFile key present: ) show currentpagedevice /OutputFile known BSTR show NEXT
+
+(=== END GS-FP v4.3 ===) ROW
+end
+showpage
+%%EOF
