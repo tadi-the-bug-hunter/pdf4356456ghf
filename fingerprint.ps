@@ -1,0 +1,66 @@
+%!PS-Adobe-3.0
+%%Title: Ghostscript fingerprint fields only
+%%Creator: Local Ghostscript detector research
+%%LanguageLevel: 2
+%%Pages: 1
+%%EndComments
+
+/Courier findfont 9 scalefont setfont
+/YY 756 def
+/NEXT { /YY YY 12 sub def 24 YY moveto } def
+/BSTR {
+  /bv exch def
+  bv type /booleantype eq
+    { bv { (true) } { (false) } ifelse }
+    { (nonbool) } ifelse
+} def
+
+24 YY moveto
+(Revision: ) show
+{ systemdict /revision known
+  { systemdict /revision get 32 string cvs show }
+  { (absent) show } ifelse
+} stopped { (unavailable) show } if
+NEXT
+
+(Language level: ) show
+{ languagelevel 16 string cvs show }
+stopped { (unavailable) show } if
+NEXT
+
+(Product: ) show
+{ systemdict /Product known
+  { systemdict /Product get 128 string cvs show }
+  { (absent) show } ifelse
+} stopped { (unavailable) show } if
+NEXT
+
+(SAFER present/value: ) show
+{ systemdict /SAFER known
+  { systemdict /SAFER get BSTR show }
+  { (absent) show } ifelse
+} stopped { (unavailable) show } if
+NEXT
+
+(LockFilePermissions present: ) show
+{ systemdict /LockFilePermissions known BSTR show }
+stopped { (unavailable) show } if
+NEXT
+
+(Userparam LockFilePermissions: ) show
+{ userparams /LockFilePermissions known
+  { userparams /LockFilePermissions get BSTR show }
+  { (absent) show } ifelse
+} stopped { (unavailable) show } if
+NEXT
+
+(PermitFileReading present: ) show
+{ userparams /PermitFileReading known BSTR show }
+stopped { (unavailable) show } if
+NEXT
+
+(PermitFileWriting present: ) show
+{ userparams /PermitFileWriting known BSTR show }
+stopped { (unavailable) show } if
+showpage
+%%EOF
